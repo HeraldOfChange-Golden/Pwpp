@@ -47,11 +47,12 @@
                                 <img src="{{ asset("images/products/olatte.png") }}" alt=""
                                     class="w-[180px] h-[180px] object-cover shadow-md rounded-full">
                             </div>
-                            <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Odading
-                                Mang
-                                Oleh</h5>
-                            <p class="text-sm text-gray-700 dark:text-gray-400 line-clamp-3 mb-2">Lorem ipsum dolor sit
-                                amet consectetur, adipisicing elit. Illum, mollitia.</p>
+                            <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Juice Blood
+
+                            </h5>
+                            <p class="text-sm text-gray-700 dark:text-gray-400 line-clamp-3 mb-2">Make you fell fresh.
+
+                            </p>
                             <p class="text-2xl font-bold text-right">$75</p>
                         </a>
 
@@ -60,15 +61,16 @@
                         <a href="#"
                             class="block max-w-md p-6 bg-white border border-gray-200 rounded-lg shadow-sm hover:bg-gray-100 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-gray-700">
                             <div class="flex justify-center items-center w-full mb-2">
-                                <img src="{{ asset("images/products/olatte.png") }}" alt=""
+                                <img src="{{ asset("images/products/ApplePie.jpg") }}" alt=""
                                     class="w-[180px] h-[180px] object-cover shadow-md rounded-full">
                             </div>
-                            <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Odading
-                                Mang
-                                Oleh</h5>
-                            <p class="text-sm text-gray-700 dark:text-gray-400 line-clamp-3 mb-2">Lorem ipsum dolor sit
-                                amet consectetur, adipisicing elit. Illum, mollitia.</p>
-                            <p class="text-2xl font-bold text-right">$75</p>
+                            <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Apple Pie
+
+                            </h5>
+                            <p class="text-sm text-gray-700 dark:text-gray-400 line-clamp-3 mb-2">Sweet like me.
+
+                            </p>
+                            <p class="text-2xl font-bold text-right">$65</p>
                         </a>
 
                     </div>
@@ -76,15 +78,16 @@
                         <a href="#"
                             class="block max-w-md p-6 bg-white border border-gray-200 rounded-lg shadow-sm hover:bg-gray-100 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-gray-700">
                             <div class="flex justify-center items-center w-full mb-2">
-                                <img src="{{ asset("images/products/olatte.png") }}" alt=""
+                                <img src="{{ asset("images/products/kebab.jpg") }}" alt=""
                                     class="w-[180px] h-[180px] object-cover shadow-md rounded-full">
                             </div>
-                            <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Odading
-                                Mang
-                                Oleh</h5>
-                            <p class="text-sm text-gray-700 dark:text-gray-400 line-clamp-3 mb-2">Lorem ipsum dolor sit
-                                amet consectetur, adipisicing elit. Illum, mollitia.</p>
-                            <p class="text-2xl font-bold text-right">$75</p>
+                            <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Kebab
+
+                            </h5>
+                            <p class="text-sm text-gray-700 dark:text-gray-400 line-clamp-3 mb-2">Warm and solft.
+
+                            </p>
+                            <p class="text-2xl font-bold text-right">$70</p>
                         </a>
 
                     </div>
@@ -92,15 +95,14 @@
                         <a href="#"
                             class="block max-w-md p-6 bg-white border border-gray-200 rounded-lg shadow-sm hover:bg-gray-100 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-gray-700">
                             <div class="flex justify-center items-center w-full mb-2">
-                                <img src="{{ asset("images/products/olatte.png") }}" alt=""
+                                <img src="{{ asset("images/products/Ronald.jpg") }}" alt=""
                                     class="w-[180px] h-[180px] object-cover shadow-md rounded-full">
                             </div>
-                            <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Odading
-                                Mang
-                                Oleh</h5>
-                            <p class="text-sm text-gray-700 dark:text-gray-400 line-clamp-3 mb-2">Lorem ipsum dolor sit
-                                amet consectetur, adipisicing elit. Illum, mollitia.</p>
-                            <p class="text-2xl font-bold text-right ">$75</p>
+                            <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">Human</h5>
+                            <p class="text-sm text-gray-700 dark:text-gray-400 line-clamp-3 mb-2">Bone, Blood, brain, lungs, teeth, feet, hands, ears, eyes, lips, heart, nothing.
+
+                            </p>
+                            <p class="text-2xl font-bold text-right ">$85</p>
                         </a>
 
                     </div>
